@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mnuHome"
+        android:title="Trang chủ" />
+    <item
+        android:id="@+id/mnuLoans"
+        android:title="Đang mượn" />
+    <item
+        android:id="@+id/mnuNotif"
+        android:title="Thông báo" />
+</menu>

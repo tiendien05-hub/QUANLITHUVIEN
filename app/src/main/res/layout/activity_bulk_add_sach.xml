@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        android:title="Nhập sách hàng loạt (CSV)"
+        android:titleTextColor="@android:color/white"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mẫu dòng: TenSach,TacGia,TheLoai,SoLuong"
+        android:textStyle="bold"
+        android:paddingTop="12dp"
+        android:paddingBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtCsv"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="top|start"
+        android:minLines="6"
+        android:maxLines="12"
+        android:scrollbars="vertical"
+        android:inputType="textMultiLine|textCapSentences"
+        android:overScrollMode="always"
+        android:hint="Ví dụ:\nDoraemon,Fujiko F. Fujio,Thiếu nhi,3\nSherlock Holmes,Arthur Conan Doyle,Trinh thám,5\nClean Code,Robert C. Martin,Lập trình,4" />
+
+    <Button
+        android:id="@+id/btnImport"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Nhập"
+        android:layout_marginTop="12dp"/>
+</LinearLayout>
